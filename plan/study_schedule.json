@@ -1,0 +1,33 @@
+{
+  "Monday": [
+    {
+      "time": "4pm-7pm",
+      "subject": "DSA",
+      "topic": "array"
+    }
+  ],
+  "Tuesday": [
+    {
+      "time": "5pm-7pm",
+      "subject": "Cloud Computing",
+      "topic": "Virtualization"
+    }
+  ],
+  "Wednesday": [],
+  "Thursday": [],
+  "Friday": [],
+  "Saturday": [],
+  "Sunday": [],
+  "tuesday": [
+    {
+      "time": "4pm to 9pm",
+      "subject": "dsa ",
+      "topic": "array"
+    },
+    {
+      "time": "9pm to 12pm",
+      "subject": "python",
+      "topic": "list"
+    }
+  ]
+}
